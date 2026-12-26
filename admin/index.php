@@ -22,8 +22,9 @@ table, th, td {
     <table>
         <tr>
             <th>Sl No</th>
-            <th>Username</th>
-            <th>Password</th>
+            <th>reevadigital</th>
+            <th>non
+        </th>
         </tr>
         <?php
             $sql = "SELECT * FROM instadetails";
